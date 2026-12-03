@@ -1,0 +1,5 @@
+# Prebuilt, no source.
+# Image: 5.10.218-android12-9-00053-g403b38012a7f-ab12800084
+# kernel-headers/ must come from the source (make ARCH=arm64 headers_install)
+# or from another prebuilt with the same base version.
+# System.map/Module.symvers left empty, same as marble.
